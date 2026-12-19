@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin · Cuanto Cobro App</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--ink:#1d2433;--mute:#6b7385;--line:#e2e5ec;--acc:#e8a200;--dark:#1f2a44;--ok:#1b7f4b;--bad:#b3261e;--warn:#b87f00}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--dark);color:#fff;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header h1{margin:0;font-size:19px}
+main{max-width:1200px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.stat b{display:block;font-size:26px;color:var(--dark)}.stat span{font-size:12px;color:var(--mute)}
+input,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:7px}
+button{cursor:pointer;background:#fff}button.pri{background:var(--acc);border-color:var(--acc);font-weight:600}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}.bar input{flex:1;min-width:180px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:760px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{font-size:12px;text-transform:uppercase;color:var(--mute);cursor:pointer}
+.tag{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;font-weight:600}
+.t-ok{background:#e9f7ef;color:var(--ok)}.t-warn{background:#fff4d6;color:var(--warn)}.t-bad{background:#fdecea;color:var(--bad)}
+#login{max-width:380px;margin:60px auto}#login label{display:block;font-size:12px;color:var(--mute);margin:10px 0 2px}#login input{width:100%}
+.err{color:var(--bad);font-size:13px;margin-top:8px}
+</style>
+</head>
+<body>
+<div id="login" class="card" style="display:none">
+  <h2 style="margin-top:0">Panel de administración</h2>
+  <label>Email</label><input id="em" type="email" autocomplete="username">
+  <label>Contraseña</label><input id="pw" type="password" autocomplete="current-password">
+  <div class="err" id="err"></div>
+  <p><button class="pri" id="go" style="width:100%">Entrar</button></p>
+</div>
+<div id="app" style="display:none">
+  <header><h1>Cuanto Cobro App · Admin</h1><div><span id="who" style="font-size:13px;color:#c7cde0;margin-right:10px"></span><button id="reload">Actualizar</button> <button id="csv">Exportar CSV</button> <button id="out">Salir</button></div></header>
+  <main>
+    <div class="stats" id="stats"></div>
+    <div class="card">
+      <div class="bar"><input id="q" placeholder="Buscar por nombre o email…">
+        <button data-f="todos" class="pri">Todos</button><button data-f="activos">Activos</button><button data-f="porvencer">Por vencer (≤7 días)</button><button data-f="vencidos">Vencidos</button></div>
+      <div class="tw"><table><thead><tr>
+        <th data-s="nombre">Usuario</th><th data-s="email">Email</th><th data-s="registrado">Registro</th><th data-s="vence">Vence</th><th data-s="dias">Días restantes</th><th data-s="pagos">Pagos</th><th data-s="total">Total pagado</th><th></th>
+      </tr></thead><tbody id="rows"></tbody></table></div>
+    </div>
+  </main>
+</div>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+"use strict";
+const C = window.CC_CONFIG || {}, $ = s => document.querySelector(s);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money = n => "$ " + (+n || 0).toLocaleString("es-AR", {maximumFractionDigits: 0});
+const fd = iso => iso ? new Date(iso).toLocaleDateString("es-AR") : "—";
+const sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY);
+let data = [], filter = "todos", sortKey = "registrado", sortDir = -1;
+
+const state = u => u.dias_restantes > 0 ? (u.dias_restantes <= 7 ? "porvencer" : "activos") : "vencidos";
+
+async function boot(){
+  const {data:{session}} = await sb.auth.getSession();
+  if(!session){ $("#login").style.display = "block"; $("#app").style.display = "none"; return; }
+  const {data:ok} = await sb.rpc("is_admin");
+  if(!ok){ await sb.auth.signOut(); $("#login").style.display = "block"; $("#err").textContent = "Esta cuenta no es administradora."; return; }
+  $("#login").style.display = "none"; $("#app").style.display = "block"; $("#who").textContent = session.user.email;
+  await load();
+}
+async function load(){
+  const {data:d, error} = await sb.rpc("admin_overview");
+  if(error){ alert("Error: " + error.message); return; }
+  data = d || []; render();
+}
+function render(){
+  const act = data.filter(u => u.dias_restantes > 0).length, pv = data.filter(u => state(u) === "porvencer").length;
+  const venc = data.length - act, ingresos = data.reduce((a, u) => a + (+u.total_pagado || 0), 0);
+  $("#stats").innerHTML = [["Usuarios registrados", data.length], ["Con suscripción activa", act], ["Vencen en 7 días", pv], ["Vencidos / sin pagar", venc], ["Ingresos totales", money(ingresos)]]
+    .map(([l, v]) => `<div class="card stat"><b>${esc(v)}</b><span>${l}</span></div>`).join("");
+  const q = $("#q").value.trim().toLowerCase();
+  const val = u => ({nombre: (u.nombre || "").toLowerCase(), email: (u.email || "").toLowerCase(), registrado: u.registrado, vence: u.vence || "", dias: u.dias_restantes ?? -9999, pagos: u.pagos, total: +u.total_pagado})[sortKey];
+  const list = data.filter(u => (filter === "todos" || (filter === "activos" ? u.dias_restantes > 0 : state(u) === filter)) && (!q || (u.nombre + " " + u.email).toLowerCase().includes(q)))
+    .sort((a, b) => (val(a) > val(b) ? 1 : -1) * sortDir);
+  $("#rows").innerHTML = list.map(u => {
+    const d = u.dias_restantes ?? 0, st = state(u);
+    const tag = st === "vencidos" ? `<span class="tag t-bad">Vencido</span>` : `<span class="tag ${st === "porvencer" ? "t-warn" : "t-ok"}">${d} día${d === 1 ? "" : "s"}</span>`;
+    return `<tr><td>${esc(u.nombre) || "—"}</td><td>${esc(u.email)}</td><td>${fd(u.registrado)}</td><td>${fd(u.vence)}</td><td>${tag}</td><td>${u.pagos}</td><td>${money(u.total_pagado)}</td><td><button data-ext="${esc(u.user_id)}" data-mail="${esc(u.email)}">+ días</button></td></tr>`;
+  }).join("") || `<tr><td colspan="8" style="color:var(--mute)">Sin resultados.</td></tr>`;
+}
+$("#go").onclick = async () => {
+  $("#err").textContent = "";
+  const {error} = await sb.auth.signInWithPassword({email: $("#em").value.trim(), password: $("#pw").value});
+  if(error) $("#err").textContent = "Email o contraseña incorrectos."; else boot();
+};
+$("#pw").addEventListener("keydown", e => { if(e.key === "Enter") $("#go").click(); });
+$("#out").onclick = async () => { await sb.auth.signOut(); location.reload(); };
+$("#reload").onclick = load;
+$("#q").oninput = render;
+document.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { filter = b.dataset.f; document.querySelectorAll("[data-f]").forEach(x => x.classList.toggle("pri", x === b)); render(); });
+document.querySelectorAll("th[data-s]").forEach(th => th.onclick = () => { sortDir = sortKey === th.dataset.s ? -sortDir : 1; sortKey = th.dataset.s; render(); });
+$("#rows").onclick = async e => {
+  const b = e.target.closest("button[data-ext]"); if(!b) return;
+  const n = parseInt(prompt(`¿Cuántos días querés sumar a ${b.dataset.mail}? (negativo para restar)`, "30"), 10);
+  if(!n) return;
+  const {error} = await sb.rpc("admin_extend", {p_user: b.dataset.ext, p_days: n});
+  if(error) alert("Error: " + error.message); else load();
+};
+$("#csv").onclick = () => {
+  const cell = v => `"${String(v == null ? "" : v).replace(/"/g, '""')}"`;
+  const rows = [["Nombre","Email","Registro","Vence","Días restantes","Pagos","Total pagado"], ...data.map(u => [u.nombre, u.email, fd(u.registrado), fd(u.vence), u.dias_restantes, u.pagos, u.total_pagado])];
+  const url = URL.createObjectURL(new Blob(["\ufeff" + rows.map(r => r.map(cell).join(",")).join("\n")], {type: "text/csv"}));
+  const a = document.createElement("a"); a.href = url; a.download = "usuarios.csv"; a.click(); URL.revokeObjectURL(url);
+};
+boot();
+</script>
+</body>
+</html>

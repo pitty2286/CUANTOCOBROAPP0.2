@@ -1,0 +1,1024 @@
+{
+  "version": 1,
+  "periodo": "2026-12",
+  "titulo": "Precios de mano de obra de la construcción — diciembre de 2026",
+  "zona": "AMBA",
+  "fuente": "AppMaestro · appmaestro.com.ar/precios/mano-de-obra/",
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "appmaestro.com.ar/precios/mano-de-obra/",
+  "revision": "2026-12-17",
+  "generado": "2026-12-17T20:19:36Z",
+  "catalogo": [
+    {
+      "rubro": "Albañilería",
+      "items": [
+        {
+          "n": "Muro de ladrillo hueco 12 cm",
+          "u": "m²",
+          "p": 21500,
+          "min": 15000,
+          "max": 28000,
+          "j": 7640,
+          "v": 0
+        },
+        {
+          "n": "Muro de ladrillo hueco 18 cm",
+          "u": "m²",
+          "p": 21500,
+          "min": 15000,
+          "max": 28000,
+          "j": 7667,
+          "v": 0
+        },
+        {
+          "n": "Muro de ladrillo común 15 cm",
+          "u": "m²",
+          "p": 23500,
+          "min": 15000,
+          "max": 32000,
+          "j": 8049,
+          "v": 0
+        },
+        {
+          "n": "Muro de ladrillo común 30 cm",
+          "u": "m²",
+          "p": 16850,
+          "min": 13700,
+          "max": 20000,
+          "j": 15975,
+          "v": 0
+        },
+        {
+          "n": "Muro de bloque cerámico 18 cm",
+          "u": "m²",
+          "p": 26476,
+          "min": 22161,
+          "max": 30790,
+          "j": 8477,
+          "v": 0
+        },
+        {
+          "n": "Colocación de venecitas / mosaicos",
+          "u": "m²",
+          "p": 32500,
+          "min": 25000,
+          "max": 40000,
+          "v": 0
+        },
+        {
+          "n": "Carpeta y contrapiso",
+          "u": "m²",
+          "p": 16500,
+          "min": 10000,
+          "max": 23000,
+          "v": 0
+        },
+        {
+          "n": "Encadenado",
+          "u": "m",
+          "p": 22000,
+          "min": 16000,
+          "max": 28000,
+          "v": 0
+        },
+        {
+          "n": "Reforma completa de baño",
+          "u": "u",
+          "p": 2800000,
+          "min": 2000000,
+          "max": 3600000,
+          "v": 0
+        },
+        {
+          "n": "Instalación cabina de ducha con columna",
+          "u": "u",
+          "p": 114646,
+          "min": 83719.83,
+          "max": 145572.14,
+          "v": 0
+        },
+        {
+          "n": "Instalación mampara de 1 hoja",
+          "u": "u",
+          "p": 94582,
+          "min": 50347.68,
+          "max": 138817.05,
+          "v": 0
+        },
+        {
+          "n": "Colocación de porcelanato",
+          "u": "m²",
+          "p": 23000,
+          "min": 18000,
+          "max": 28000,
+          "v": 0
+        }
+      ]
+    },
+    {
+      "rubro": "Revoques",
+      "items": [
+        {
+          "n": "Revoque grueso + fino a la cal",
+          "u": "m²",
+          "p": 8657,
+          "j": 8657,
+          "b": "jornal"
+        },
+        {
+          "n": "Revoque grueso",
+          "u": "m²",
+          "p": 5278,
+          "j": 5278,
+          "b": "jornal"
+        },
+        {
+          "n": "Revoque de yeso (engrosado + enlucido)",
+          "u": "m²",
+          "p": 10650,
+          "min": 7300,
+          "max": 14000,
+          "j": 6109,
+          "v": 0
+        },
+        {
+          "n": "Revestimiento símil piedra exterior",
+          "u": "m²",
+          "p": 7445,
+          "j": 7445,
+          "b": "jornal"
+        }
+      ]
+    },
+    {
+      "rubro": "Contrapisos y carpetas",
+      "items": [
+        {
+          "n": "Contrapiso de cascote sobre terreno",
+          "u": "m²",
+          "p": 16500,
+          "min": 10000,
+          "max": 23000,
+          "j": 4833,
+          "v": 0
+        },
+        {
+          "n": "Contrapiso de cascote sobre losa",
+          "u": "m²",
+          "p": 16500,
+          "min": 10000,
+          "max": 23000,
+          "j": 3842,
+          "v": 0
+        },
+        {
+          "n": "Carpeta cementicia",
+          "u": "m²",
+          "p": 7000,
+          "min": 5000,
+          "max": 9000,
+          "v": 0
+        }
+      ]
+    },
+    {
+      "rubro": "Pisos y revestimientos",
+      "items": [
+        {
+          "n": "Colocación de cerámica en piso",
+          "u": "m²",
+          "p": 17500,
+          "min": 11000,
+          "max": 24000,
+          "j": 6805,
+          "v": 0
+        },
+        {
+          "n": "Colocación de porcelanato en piso",
+          "u": "m²",
+          "p": 24250,
+          "min": 21000,
+          "max": 27500,
+          "j": 9669,
+          "v": 0
+        },
+        {
+          "n": "Colocación de cerámica en pared",
+          "u": "m²",
+          "p": 17500,
+          "min": 11000,
+          "max": 24000,
+          "j": 13363,
+          "v": 0
+        },
+        {
+          "n": "Colocación de piso flotante",
+          "u": "m²",
+          "p": 4200,
+          "j": 4200,
+          "b": "jornal"
+        }
+      ]
+    },
+    {
+      "rubro": "Durlock",
+      "items": [
+        {
+          "n": "Tabique de Durlock (estructura + placa)",
+          "u": "m²",
+          "p": 22500,
+          "min": 15000,
+          "max": 30000,
+          "j": 5161,
+          "v": 0
+        },
+        {
+          "n": "Cielorraso suspendido de Durlock",
+          "u": "m²",
+          "p": 3396,
+          "j": 3396,
+          "b": "jornal"
+        }
+      ]
+    },
+    {
+      "rubro": "Impermeabilización",
+      "items": [
+        {
+          "n": "Colocación de membrana asfáltica",
+          "u": "m²",
+          "p": 19000,
+          "min": 13000,
+          "max": 25000,
+          "j": 3483,
+          "v": 0
+        },
+        {
+          "n": "Aplicación de membrana líquida",
+          "u": "m²",
+          "p": 2833,
+          "j": 2833,
+          "b": "jornal"
+        }
+      ]
+    },
+    {
+      "rubro": "Pintura",
+      "items": [
+        {
+          "n": "Pintura látex interior (2 manos)",
+          "u": "m²",
+          "p": 1976,
+          "j": 1976,
+          "b": "jornal"
+        },
+        {
+          "n": "Pintura látex exterior (2 manos)",
+          "u": "m²",
+          "p": 9000,
+          "min": 6000,
+          "max": 12000,
+          "j": 2214,
+          "v": 0
+        },
+        {
+          "n": "Pintura de cielorraso",
+          "u": "m²",
+          "p": 8750,
+          "min": 5000,
+          "max": 12500,
+          "v": 0
+        },
+        {
+          "n": "Enduido plástico + pintura",
+          "u": "m²",
+          "p": 13000,
+          "min": 9000,
+          "max": 17000,
+          "v": 0
+        },
+        {
+          "n": "Pintura sintética / esmalte",
+          "u": "m²",
+          "p": 10500,
+          "min": 7000,
+          "max": 14000,
+          "v": 0
+        },
+        {
+          "n": "Pintura epoxy",
+          "u": "m²",
+          "p": 10600,
+          "min": 6700,
+          "max": 14500,
+          "v": 0
+        },
+        {
+          "n": "Pintura en altura",
+          "u": "m²",
+          "p": 11100,
+          "min": 8700,
+          "max": 13500,
+          "v": 0
+        },
+        {
+          "n": "Revoque Tarquini",
+          "u": "m²",
+          "p": 22500,
+          "min": 15000,
+          "max": 30000,
+          "v": 0
+        },
+        {
+          "n": "Pintura monoambiente (solo m.o.)",
+          "u": "u",
+          "p": 192500,
+          "min": 130000,
+          "max": 255000,
+          "v": 0
+        },
+        {
+          "n": "Pintura 2 ambientes + baño",
+          "u": "u",
+          "p": 475000,
+          "min": 300000,
+          "max": 650000,
+          "v": 0
+        },
+        {
+          "n": "Colocación de papel tapiz",
+          "u": "m²",
+          "p": 11000,
+          "min": 8000,
+          "max": 14000,
+          "v": 0
+        },
+        {
+          "n": "Jornada pintor (reparaciones varias)",
+          "u": "jornada",
+          "p": 113849,
+          "min": 81991.84,
+          "max": 145705.57,
+          "v": 0
+        },
+        {
+          "n": "Impermeabilización de azotea con membrana líquida",
+          "u": "m²",
+          "p": 13500,
+          "min": 9000,
+          "max": 18000,
+          "v": 0
+        },
+        {
+          "n": "Reparaciones varias por jornada",
+          "u": "jornada",
+          "p": 77500,
+          "min": 55000,
+          "max": 100000,
+          "v": 0
+        }
+      ]
+    },
+    {
+      "rubro": "Hormigón",
+      "items": [
+        {
+          "n": "Hormigonado (colado y vibrado)",
+          "u": "m³",
+          "p": 150000,
+          "min": 120000,
+          "max": 180000,
+          "j": 30291,
+          "v": 0
+        }
+      ]
+    },
+    {
+      "rubro": "Movimiento de suelo",
+      "items": [
+        {
+          "n": "Excavación manual",
+          "u": "m³",
+          "p": 52430,
+          "min": 43874,
+          "max": 60985,
+          "j": 15094,
+          "v": 0
+        }
+      ]
+    },
+    {
+      "rubro": "Electricidad",
+      "items": [
+        {
+          "n": "Boca eléctrica (cañería, cableado y llave)",
+          "u": "punto",
+          "p": 44091,
+          "min": 29436.47,
+          "max": 58746.18,
+          "v": 0
+        },
+        {
+          "n": "Cambio de llave térmica o disyuntor",
+          "u": "u",
+          "p": 40000,
+          "min": 25000,
+          "max": 55000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de llave termomagnética",
+          "u": "u",
+          "p": 42500,
+          "min": 25000,
+          "max": 60000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de toma eléctrica para A/C",
+          "u": "u",
+          "p": 77500,
+          "min": 50000,
+          "max": 105000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de ventilador de techo",
+          "u": "u",
+          "p": 52500,
+          "min": 45000,
+          "max": 60000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de ventilador de techo con luz",
+          "u": "u",
+          "p": 62500,
+          "min": 47000,
+          "max": 78000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de campana extractora",
+          "u": "u",
+          "p": 82500,
+          "min": 45000,
+          "max": 120000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de cocina eléctrica",
+          "u": "u",
+          "p": 50500,
+          "min": 35000,
+          "max": 66000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de anafe eléctrico",
+          "u": "u",
+          "p": 37000,
+          "min": 28000,
+          "max": 46000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de termotanque eléctrico",
+          "u": "u",
+          "p": 95000,
+          "min": 50000,
+          "max": 140000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de calefactor eléctrico",
+          "u": "u",
+          "p": 55000,
+          "min": 45000,
+          "max": 65000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de detector de humo",
+          "u": "u",
+          "p": 54000,
+          "min": 34000,
+          "max": 74000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de timbre eléctrico",
+          "u": "u",
+          "p": 104000,
+          "min": 38000,
+          "max": 170000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de pararrayos",
+          "u": "u",
+          "p": 272500,
+          "min": 205000,
+          "max": 340000,
+          "v": 0
+        },
+        {
+          "n": "Puesta a tierra (jabalina)",
+          "u": "u",
+          "p": 110000,
+          "min": 70000,
+          "max": 150000,
+          "v": 0
+        },
+        {
+          "n": "Cableado completo monoambiente",
+          "u": "u",
+          "p": 475000,
+          "min": 300000,
+          "max": 650000,
+          "v": 0
+        },
+        {
+          "n": "Trámites de conexión eléctrica",
+          "u": "u",
+          "p": 145000,
+          "min": 110000,
+          "max": 180000,
+          "v": 0
+        },
+        {
+          "n": "Certificado DCI (instalación eléctrica)",
+          "u": "u",
+          "p": 250000,
+          "min": 150000,
+          "max": 350000,
+          "v": 0
+        },
+        {
+          "n": "Diagnóstico cortocircuito y reparación",
+          "u": "u",
+          "p": 70000,
+          "min": 45000,
+          "max": 95000,
+          "v": 0
+        },
+        {
+          "n": "Visita de diagnóstico / presupuesto",
+          "u": "u",
+          "p": 40000,
+          "min": 25000,
+          "max": 55000,
+          "v": 0
+        },
+        {
+          "n": "Colocación / cambio tecla de encendido",
+          "u": "u",
+          "p": 18000,
+          "min": 16000,
+          "max": 20000,
+          "v": 0
+        },
+        {
+          "n": "Instalación portero eléctrico",
+          "u": "u",
+          "p": 102130,
+          "min": 38328.5,
+          "max": 165931.86,
+          "v": 0
+        },
+        {
+          "n": "Cambio / instalacion de disyuntor",
+          "u": "u",
+          "p": 37025,
+          "min": 26274.15,
+          "max": 47774.91,
+          "v": 0
+        },
+        {
+          "n": "Boca nueva de toma o interruptor",
+          "u": "u",
+          "p": 49000,
+          "min": 30000,
+          "max": 68000,
+          "v": 0
+        }
+      ]
+    },
+    {
+      "rubro": "Plomería",
+      "items": [
+        {
+          "n": "Destapación simple (pileta o inodoro)",
+          "u": "u",
+          "p": 66500,
+          "min": 50000,
+          "max": 83000,
+          "v": 0
+        },
+        {
+          "n": "Destapación con máquina eléctrica",
+          "u": "u",
+          "p": 90000,
+          "min": 60000,
+          "max": 120000,
+          "v": 0
+        },
+        {
+          "n": "Desobstrucción de cañería principal",
+          "u": "u",
+          "p": 117500,
+          "min": 85000,
+          "max": 150000,
+          "v": 0
+        },
+        {
+          "n": "Cambio de canilla o manguera",
+          "u": "u",
+          "p": 40000,
+          "min": 30000,
+          "max": 50000,
+          "v": 0
+        },
+        {
+          "n": "Cambio de bidet",
+          "u": "u",
+          "p": 40500,
+          "min": 30000,
+          "max": 51000,
+          "v": 0
+        },
+        {
+          "n": "Cambio de pileta de cocina o baño",
+          "u": "u",
+          "p": 43500,
+          "min": 28000,
+          "max": 59000,
+          "v": 0
+        },
+        {
+          "n": "Sifón o trampa bajo pileta",
+          "u": "u",
+          "p": 44500,
+          "min": 40000,
+          "max": 49000,
+          "v": 0
+        },
+        {
+          "n": "Llave de paso o válvula de corte",
+          "u": "u",
+          "p": 43000,
+          "min": 31000,
+          "max": 55000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de lavavajillas",
+          "u": "u",
+          "p": 40500,
+          "min": 26000,
+          "max": 55000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de termotanque eléctrico",
+          "u": "u",
+          "p": 82500,
+          "min": 45000,
+          "max": 120000,
+          "v": 0
+        },
+        {
+          "n": "Cambio de bomba presurizadora",
+          "u": "u",
+          "p": 87500,
+          "min": 55000,
+          "max": 120000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de cabina de ducha (sin columna)",
+          "u": "u",
+          "p": 65500,
+          "min": 48000,
+          "max": 83000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de mampara de baño",
+          "u": "u",
+          "p": 81000,
+          "min": 50000,
+          "max": 112000,
+          "v": 0
+        },
+        {
+          "n": "Visita de diagnóstico",
+          "u": "u",
+          "p": 51606,
+          "min": 19310.38,
+          "max": 83902,
+          "v": 0
+        },
+        {
+          "n": "Instalación de lavasecarropas",
+          "u": "u",
+          "p": 31512,
+          "min": 22661,
+          "max": 40363,
+          "v": 0
+        },
+        {
+          "n": "Instalación cabina de ducha con columna",
+          "u": "u",
+          "p": 114646,
+          "min": 83719.83,
+          "max": 145572.14,
+          "v": 0
+        },
+        {
+          "n": "Instalación mampara de 1 hoja",
+          "u": "u",
+          "p": 94582,
+          "min": 50347.68,
+          "max": 138817.05,
+          "v": 0
+        },
+        {
+          "n": "Instalación columna de ducha",
+          "u": "u",
+          "p": 60500,
+          "min": 46000,
+          "max": 75000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de secarropas",
+          "u": "u",
+          "p": 32635,
+          "min": 25560.5,
+          "max": 39709.75,
+          "v": 0
+        },
+        {
+          "n": "Cambio de canilla o grifería",
+          "u": "u",
+          "p": 54000,
+          "min": 43000,
+          "max": 65000,
+          "v": 0
+        },
+        {
+          "n": "Cambio de flexible / manguera que pierde",
+          "u": "u",
+          "p": 47500,
+          "min": 41000,
+          "max": 54000,
+          "v": 0
+        },
+        {
+          "n": "Arreglo de mochila / inodoro",
+          "u": "u",
+          "p": 50500,
+          "min": 41000,
+          "max": 60000,
+          "v": 0
+        },
+        {
+          "n": "Reparación de pérdida en cañería (a la vista)",
+          "u": "u",
+          "p": 79000,
+          "min": 42000,
+          "max": 116000,
+          "v": 0
+        },
+        {
+          "n": "Pérdida en cañería embutida",
+          "u": "u",
+          "p": 98500,
+          "min": 65000,
+          "max": 132000,
+          "v": 0
+        }
+      ]
+    },
+    {
+      "rubro": "Gas",
+      "items": [
+        {
+          "n": "Visita de diagnóstico",
+          "u": "u",
+          "p": 43000,
+          "min": 30000,
+          "max": 56000,
+          "v": 0
+        },
+        {
+          "n": "Diagnóstico de calefón o termotanque",
+          "u": "u",
+          "p": 29000,
+          "min": 22000,
+          "max": 36000,
+          "v": 0
+        },
+        {
+          "n": "Diagnóstico de calefactor",
+          "u": "u",
+          "p": 53500,
+          "min": 42000,
+          "max": 65000,
+          "v": 0
+        },
+        {
+          "n": "Diagnóstico de cocina u horno",
+          "u": "u",
+          "p": 54000,
+          "min": 33000,
+          "max": 75000,
+          "v": 0
+        },
+        {
+          "n": "Prueba de hermeticidad",
+          "u": "u",
+          "p": 92500,
+          "min": 62000,
+          "max": 123000,
+          "v": 0
+        },
+        {
+          "n": "Habilitación / rehabilitación de gas",
+          "u": "u",
+          "p": 373500,
+          "min": 311000,
+          "max": 436000,
+          "v": 0
+        },
+        {
+          "n": "Reconexión de gas",
+          "u": "u",
+          "p": 280000,
+          "min": 235000,
+          "max": 325000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de calefón a gas",
+          "u": "u",
+          "p": 105000,
+          "min": 80000,
+          "max": 130000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de termotanque a gas",
+          "u": "u",
+          "p": 95000,
+          "min": 75000,
+          "max": 115000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de caldera (calefacción central)",
+          "u": "u",
+          "p": 442500,
+          "min": 285000,
+          "max": 600000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de calefactor de tiro balanceado",
+          "u": "u",
+          "p": 147500,
+          "min": 105000,
+          "max": 190000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de calefactor de tiro natural",
+          "u": "u",
+          "p": 90000,
+          "min": 75000,
+          "max": 105000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de rejilla de ventilación",
+          "u": "u",
+          "p": 69000,
+          "min": 38000,
+          "max": 100000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de cocina a gas",
+          "u": "u",
+          "p": 111000,
+          "min": 90000,
+          "max": 132000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de horno a gas",
+          "u": "u",
+          "p": 115000,
+          "min": 90000,
+          "max": 140000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de anafe a gas",
+          "u": "u",
+          "p": 85000,
+          "min": 60000,
+          "max": 110000,
+          "v": 0
+        },
+        {
+          "n": "Instalación de cocina industrial",
+          "u": "u",
+          "p": 163000,
+          "min": 128000,
+          "max": 198000,
+          "v": 0
+        },
+        {
+          "n": "Instalación estufa sin salida",
+          "u": "u",
+          "p": 84460,
+          "min": 72604,
+          "max": 96315,
+          "v": 0
+        },
+        {
+          "n": "Diagnóstico para reparación de anafe a gas",
+          "u": "u",
+          "p": 50000,
+          "min": 36666.67,
+          "max": 63333.33,
+          "v": 0
+        },
+        {
+          "n": "Diagnóstico para reparación de cocina a gas",
+          "u": "u",
+          "p": 43333,
+          "min": 33333.33,
+          "max": 53333.33,
+          "v": 0
+        }
+      ]
+    },
+    {
+      "rubro": "Carpintería",
+      "items": [
+        {
+          "n": "Ajuste de puerta que no cierra bien",
+          "u": "u",
+          "p": 31000,
+          "min": 22000,
+          "max": 40000,
+          "v": 0
+        },
+        {
+          "n": "Colocación de puerta placa",
+          "u": "u",
+          "p": 110000,
+          "min": 70000,
+          "max": 150000,
+          "v": 0
+        },
+        {
+          "n": "Cambio de cerradura",
+          "u": "u",
+          "p": 47000,
+          "min": 28000,
+          "max": 66000,
+          "v": 0
+        },
+        {
+          "n": "Mueble de cocina a medida (melamina)",
+          "u": "m",
+          "p": 400000,
+          "min": 250000,
+          "max": 550000,
+          "v": 0
+        },
+        {
+          "n": "Reparación de mueble o cajón",
+          "u": "u",
+          "p": 50000,
+          "min": 40000,
+          "max": 60000,
+          "v": 0
+        },
+        {
+          "n": "Pulido e hidrolaqueado pisos por m2",
+          "u": "m²",
+          "p": 28127,
+          "min": 16546.67,
+          "max": 39706.67,
+          "v": 0
+        }
+      ]
+    }
+  ]
+}
